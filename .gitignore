@@ -1,0 +1,10 @@
+# Backup files
+**/*.rs.bk
+
+# Local environment / editor
+.env
+.venv
+*.local.yaml
+
+# Agent or features specific files
+features.md
